@@ -1,0 +1,370 @@
+{
+  "_readme": "Edit this file to update your portfolio content. Projects are listed in the 'projects' array below (no Sanity needed).",
+  "name": "Krishanthan",
+  "role": "Associate Software Engineer",
+  "headline": "I build secure, full-stack products that ship.",
+  "stack": "Web. Mobile. Cloud.",
+  "pitch": "Software Engineering graduate and adaptable Associate Software Engineer building full-stack web and mobile applications with TypeScript, Java, React/Next.js, and MySQL/MongoDB. I focus on secure backend engineering, containerized deployments, and delivering end-to-end solutions from idea to production.",
+  "availability": "Open to freelance projects and full-time roles",
+  "email": "krishanthan4@outlook.com",
+  "github": "https://github.com/krishanthan4",
+  "linkedin": "https://www.linkedin.com/in/rkrishanthan/",
+  "medium": "https://medium.com/@Rkrishanthan",
+  "about": {
+    "title": "From curiosity to production.",
+    "paragraphs": [
+      "I’m a Software Engineering graduate and Associate Software Engineer with hands-on experience building full-stack web and mobile applications using TypeScript, Java, React/Next.js, and MySQL/MongoDB.",
+      "I enjoy connecting business needs with deep technical execution. From containerized deployments and Kubernetes orchestration to security-focused backend engineering, I build solutions that are practical, reliable, and ready for real users.",
+      "I’ve shipped production platforms, automated workflows, and delivered end-to-end client solutions — from requirements and design through development, testing, deployment, and handover."
+    ]
+  },
+  "stats": [
+    {
+      "type": "projects",
+      "label": "Projects",
+      "offset": 0
+    },
+    {
+      "type": "clients",
+      "label": "Clients"
+    },
+    {
+      "value": "15+",
+      "label": "Technologies"
+    }
+  ],
+  "clients": [
+    {
+      "name": "Hack Kap",
+      "industry": "Cybersecurity",
+      "year": "2025",
+      "work": "Built a Next.js and TypeScript submission portal integrated with the Google Drive API for security challenges, eliminating manual file handling for 40+ users. Also developed the MVP of a cloud-native cybersecurity training platform with CTF labs.",
+      "url": "https://hackkap.com"
+    },
+    {
+      "name": "MH Dosa Hut",
+      "industry": "Food & Hospitality",
+      "year": "2025",
+      "work": "Launched and maintained an SEO-optimized client website, structuring site metadata and architecture to improve search visibility.",
+      "url": "https://mhdosahut.com"
+    },
+    {
+      "name": "Skyline Access",
+      "industry": "Business Services",
+      "year": "2025",
+      "work": "Launched and maintained an SEO-optimized client website, structuring site metadata and architecture to reach top Google rankings for targeted keywords.",
+      "url": "https://skyline-access.com"
+    }
+  ],
+  "services": [
+    {
+      "title": "Web applications",
+      "icon": "globe",
+      "text": "Full-stack web platforms built with React, Next.js, Node.js, and TypeScript — from MVP to production."
+    },
+    {
+      "title": "Mobile apps",
+      "icon": "smartphone",
+      "text": "Cross-platform mobile apps with React Native/Expo and Flutter, including real-time features and push notifications."
+    },
+    {
+      "title": "Cloud & DevOps",
+      "icon": "monitor",
+      "text": "Containerized deployments with Docker, Kubernetes/K3s, and CI/CD pipelines for reliable releases."
+    },
+    {
+      "title": "Secure engineering",
+      "icon": "shield",
+      "text": "Security-focused backend development with a bug-hunter’s mindset, from auth to API protection."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "items": [
+        "Java",
+        "TypeScript",
+        "JavaScript",
+        "PHP"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Bootstrap",
+        "Zustand"
+      ]
+    },
+    {
+      "category": "Mobile",
+      "items": [
+        "React Native",
+        "Expo",
+        "Flutter",
+        "Android (Java)"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "Spring Boot",
+        "Jakarta EE",
+        "REST APIs"
+      ]
+    },
+    {
+      "category": "Databases",
+      "items": [
+        "MySQL",
+        "MongoDB",
+        "PostgreSQL",
+        "SQLite",
+        "Firebase Firestore",
+        "Prisma",
+        "Hibernate"
+      ]
+    },
+    {
+      "category": "DevOps & Tools",
+      "items": [
+        "Docker",
+        "Kubernetes",
+        "GitHub Actions",
+        "Linux",
+        "Git",
+        "AWS (Basic)"
+      ]
+    }
+  ],
+  "skillsNote": "I have a foundation in web application security and ethical hacking, which helps me build safer software. I also use AI coding agents like Claude Code and OpenCode to speed up delivery without compromising quality.",
+  "experience": [
+    {
+      "period": "Mar 2025 – Present",
+      "title": "Freelance Software Developer",
+      "company": "Self-employed",
+      "description": "Managing client projects end to end — from requirements and solution design through development, testing, deployment, and handover. Built full-stack platforms, cross-platform mobile apps, and SEO-optimized client websites for real businesses."
+    },
+    {
+      "period": "Nov 2025 – Feb 2026",
+      "title": "Full Stack Developer (Contract)",
+      "company": "Hack Kap",
+      "description": "Built the MVP of a cloud-native cybersecurity training platform with CTF labs using React, Next.js, and Node.js. Implemented OAuth 2.0 auth, automated VPS deployments with GitHub Actions and K3s, containerized services with Docker, and secured APIs with Arcjet."
+    },
+    {
+      "period": "Apr 2023 – May 2024",
+      "title": "Independent Security Researcher",
+      "company": "Self-directed",
+      "description": "Discovered and responsibly disclosed an IDOR vulnerability within Kajabi Email Services, helping secure customer data across 100,000+ businesses and 75 million end-users."
+    }
+  ],
+  "testimonials": [],
+  "projects": [
+    {
+      "slug": "resume2apply",
+      "title": "Resume2apply",
+      "subtitle": "Full-Stack Resume & Job Application Platform",
+      "year": "2025",
+      "description": "A full-stack job application platform for tracking jobs, managing target companies, and generating ATS-optimized resumes and cover letters.",
+      "longDescription": [
+        "Resume2apply is a full-stack job application platform built to streamline the job search process. It combines job tracking, company management, and document generation in one place.",
+        "I architected protected server-side API routes and custom multi-provider authentication across Email/Password, Google OAuth, and Outlook OAuth. The app includes an interactive Kanban board for job tracking, dynamic resume/cover letter generation with ATS-optimized PDF export, and automated email outreach workflows using Resend with OAuth-authenticated Gmail and Outlook sending."
+      ],
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "React 19",
+        "Tailwind CSS",
+        "MongoDB",
+        "Zustand",
+        "Resend"
+      ],
+      "links": {},
+      "challenges": [
+        "Supporting multiple authentication providers (Email/Password, Google OAuth, Outlook OAuth) with a consistent secure session flow.",
+        "Generating ATS-optimized PDFs from structured profile data while keeping the editing experience smooth."
+      ],
+      "learnings": [
+        "Designing protected server-side API routes and auth flows for real multi-provider use cases.",
+        "Building workflow-driven product features (Kanban, outreach, document generation) that connect into one cohesive system."
+      ],
+      "order": 1
+    },
+    {
+      "slug": "week-tracker",
+      "title": "Week Tracker",
+      "subtitle": "Weekly Schedule & Activity Tracking Application",
+      "year": "2025",
+      "description": "A weekly time-tracking web app with a calendar-style grid, analytics dashboard, and Google-authenticated cloud sync.",
+      "longDescription": [
+        "Week Tracker is a weekly time-tracking web application designed around a calendar-style grid for fast activity logging.",
+        "It supports multi-cell drag selection, percentage-based partial slot splits, collapsible sleeping hours, 30/60-minute granularity controls, and customizable activity labels categorized by productivity level. I also built a memoized analytics engine that filters logs across time ranges, calculates hour breakdowns, and infers unlogged sleep gaps within configured sleep windows."
+      ],
+      "tags": [
+        "Next.js",
+        "Tailwind CSS",
+        "Firebase Firestore",
+        "Zustand",
+        "Headless UI"
+      ],
+      "links": {},
+      "challenges": [
+        "Making the calendar grid interaction feel natural while supporting drag selection and partial time-slot splits.",
+        "Keeping analytics accurate across time ranges and custom productivity categories."
+      ],
+      "learnings": [
+        "Modeling time-based UI state carefully to avoid edge-case bugs in scheduling interfaces.",
+        "Using memoized analytics and scoped cloud storage for a responsive, per-user experience."
+      ],
+      "order": 2
+    },
+    {
+      "slug": "linkedout",
+      "title": "LinkedOut",
+      "subtitle": "LinkedIn Productivity Blocker for Developers",
+      "year": "2025",
+      "description": "A Chrome extension that gates LinkedIn access behind LeetCode challenges to reduce distractions.",
+      "longDescription": [
+        "LinkedOut is a custom Chrome extension built to reduce social media distractions by gating access to LinkedIn behind interactive coding challenges.",
+        "It uses Manifest V3, real-time URL interception, and DOM manipulation to enforce mandatory LeetCode problem solving before granting access. The extension persists streak data, block timers, and user permissions with chrome.storage and includes a lightweight settings UI for customizing blocking behavior."
+      ],
+      "tags": [
+        "JavaScript",
+        "Chrome Extension",
+        "Manifest V3",
+        "CSS",
+        "HTML"
+      ],
+      "links": {},
+      "challenges": [
+        "Intercepting navigation reliably while working within Manifest V3 extension constraints.",
+        "Keeping the blocking experience firm but usable with configurable settings and persisted state."
+      ],
+      "learnings": [
+        "Practical browser extension architecture using service workers and chrome.storage.",
+        "Designing behavior-change tools with simple, transparent UX."
+      ],
+      "order": 3
+    },
+    {
+      "slug": "letschat",
+      "title": "LetsChat",
+      "subtitle": "Real-Time Messaging Mobile Application",
+      "year": "2024",
+      "description": "A real-time mobile messaging app with WebSocket chat, media sharing, stories, and push notifications.",
+      "longDescription": [
+        "LetsChat is a real-time messaging mobile application built with React Native (Expo) and a Jakarta EE backend.",
+        "It uses persistent socket connections for low-latency bi-directional messaging and live presence updates. The app integrates Firebase Storage and FCM for media/story content and push notifications, and uses FlashList plus AsyncStorage caching to keep message rendering smooth and responsive."
+      ],
+      "tags": [
+        "React Native",
+        "Expo",
+        "Jakarta EE",
+        "Hibernate",
+        "MySQL",
+        "Firebase",
+        "WebSockets"
+      ],
+      "links": {},
+      "challenges": [
+        "Maintaining low-latency real-time messaging with reliable presence updates.",
+        "Keeping large chat lists performant on mobile devices."
+      ],
+      "learnings": [
+        "Building real-time mobile experiences with WebSockets and event-driven notifications.",
+        "Performance tuning in React Native using efficient list rendering and local caching."
+      ],
+      "order": 4
+    },
+    {
+      "slug": "befit",
+      "title": "BeFit",
+      "subtitle": "Sports E-Commerce Mobile Platform",
+      "year": "2024",
+      "description": "A sports e-commerce mobile platform with admin analytics, secure APIs, push notifications, and PDF reporting.",
+      "longDescription": [
+        "BeFit is a sports e-commerce mobile platform with both customer-facing and administrative capabilities.",
+        "I built a real-time admin dashboard for tracking KPIs and sales performance, an automated PDF report generation engine with secure document sharing, persistent session management, and push notification flows for engagement. The system also addressed common web/mobile security risks including SQL Injection, XSS, and CORS issues."
+      ],
+      "tags": [
+        "Java",
+        "Android",
+        "PHP",
+        "MySQL",
+        "Google Maps API",
+        "FCM"
+      ],
+      "links": {},
+      "challenges": [
+        "Delivering reliable admin reporting and PDF generation on mobile.",
+        "Securing API communication and mitigating common injection/CORS vulnerabilities."
+      ],
+      "learnings": [
+        "End-to-end mobile product development with backend integration and operational dashboards.",
+        "Applying practical security hardening in a real application stack."
+      ],
+      "order": 5
+    },
+    {
+      "slug": "sahira-state-university",
+      "title": "Sahira State University",
+      "subtitle": "Employee Management System",
+      "year": "2024",
+      "description": "A full-stack employee management system for university staff operations, attendance, and records.",
+      "longDescription": [
+        "Sahira State University Employee Management System is a full-stack enterprise web application built to digitize administrative operations for university staff and faculty.",
+        "It includes role-based access control, secure authentication, optimized relational schemas for employee/department data, and responsive CRUD workflows with RESTful APIs for administrative tasks and reporting."
+      ],
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Next.js",
+        "MySQL"
+      ],
+      "links": {},
+      "challenges": [
+        "Designing RBAC and data access rules for different departmental roles.",
+        "Structuring relational data for efficient employee and department queries."
+      ],
+      "learnings": [
+        "Building enterprise-style CRUD systems with clear role boundaries.",
+        "Designing maintainable full-stack architectures with Spring Boot and React/Next.js."
+      ],
+      "order": 6
+    },
+    {
+      "slug": "busease",
+      "title": "BusEase",
+      "subtitle": "Online Bus Ticket Booking Application",
+      "year": "2023",
+      "description": "A cross-platform bus ticket booking app for passengers and operators with in-app payments and real-time alerts.",
+      "longDescription": [
+        "BusEase is a cross-platform transit application built for passengers and operators using Flutter and Clean Architecture principles.",
+        "It integrates the PayHere mobile SDK for native in-app ticket purchases and uses Firebase Cloud Messaging for instant booking confirmations and schedule alerts. The app was structured for reliability with role-based flows and crash-aware production monitoring."
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Express.js",
+        "Firebase Firestore",
+        "PayHere",
+        "FCM"
+      ],
+      "links": {},
+      "challenges": [
+        "Supporting two distinct user roles (passengers and operators) with clean, maintainable architecture.",
+        "Integrating native payments and real-time notifications into a smooth booking flow."
+      ],
+      "learnings": [
+        "Applying Clean Architecture in a cross-platform mobile product.",
+        "Building dependable transaction and notification flows for real-world users."
+      ],
+      "order": 7
+    }
+  ]
+}
