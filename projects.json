@@ -1,0 +1,742 @@
+[
+  {
+    "_id": "011f6126-e395-4489-9b87-91f64eaf45a1",
+    "_type": "project",
+    "challenges": [
+      "Sending emails with the user's own email. and the mail should not ended up in spam folder or banning the email account as well."
+    ],
+    "description": "This platform can create the CV, Edit the CV perfectly for the applying company and job position, schedule job application emails, and keep track applied jobs.\nDo all of these in seconds",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/8206e8e6f16f9a31bd0a3d8ca09f9b84adabc000-1385x756.png",
+    "learnings": [
+      "outlook authentication and publishing/ verifying the app from the google cloud console"
+    ],
+    "links": {
+      "github": "https://github.com/krishanthan4/resume2apply",
+      "live": "https://resume2apply.krish4.tech"
+    },
+    "longDescription": [
+      "I went to solve my own little problem ,and it ended up as a SaaS"
+    ],
+    "order": 1,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/48e2e69aefcd0fae52a6e585e2b93239384a984c-1343x678.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/87e84e1a50e9d392d6aefa3eef6ee0facbeef984-1386x814.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/92325570c9fca277c307f0116c51f14712b2dc09-1385x750.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/70da6896c0561472bb9daa8471b2edc78e068d80-1384x780.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/3ae8c83975181adee5973c7bd828e565ada7b2d4-1377x816.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "resume2apply"
+    },
+    "subtitle": "Automate and Speedup Job Applying Process, perfect for Tech People",
+    "tags": [
+      "Next.js",
+      "mongodb",
+      "email-sending"
+    ],
+    "title": "Resume2Apply",
+    "year": "2026"
+  },
+  {
+    "_id": "e2ae5f62-22cd-4979-9375-2ca77255d874",
+    "_type": "project",
+    "challenges": [
+      "creating and using custom made cells "
+    ],
+    "description": "I’ve been using an paper template to track my time since my O/L days.\nIn it, what I usually do is log my work by color-coding what I was doing every 30 minutes (or at the end of a task).I first learned this technique in 2021 during an ICT online class from Ravindu Bandaranayake Sir.Even though I didn’t use this method daily",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/f697a0136f531839331b36ddf076e0728e15f715-1389x820.png",
+    "learnings": null,
+    "links": {
+      "live": "https://week-tracker.krish4.tech"
+    },
+    "longDescription": [
+      "I’ve been using an paper template to track my time since my O/L days.\nIn it, what I usually do is log my work by color-coding what I was doing every 30 minutes (or at the end of a task).\nI first learned this technique in 2021 during an ICT online class from Ravindu Bandaranayake Sir.\nEven though I didn’t use this method daily ,it really helped me understand:\n\nhow much time I was wasting\nhow productive my day actually was\n\nProblem 🤔\nThe biggest disadvantage of using pen & paper is the extra effort required.\nLogging every 30 minutes itself became another separate task.\n\nSo I tried many time-tracking apps and websites…\nBut none of them perfectly fit my use case.\n\nSolution 💡\nSo… I built my own app."
+    ],
+    "order": 3,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/d44cc819c80250d234b8d1b3962aef070fa90393-1600x900.jpg"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "week-tracker"
+    },
+    "subtitle": "Track your daily activities",
+    "tags": [
+      "Next.js",
+      "Firebase"
+    ],
+    "title": "week tracker - Track your Week ",
+    "year": "2025"
+  },
+  {
+    "_id": "01de073a-38a4-4341-bcf9-ab48472b7b81",
+    "_type": "project",
+    "challenges": null,
+    "description": null,
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/5a6661e41432766565e538c11a061c0325807e5f-1232x5017.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": null,
+    "slug": {
+      "_type": "slug",
+      "current": "buy-source-code"
+    },
+    "subtitle": null,
+    "tags": [
+      "Next.js",
+      "DaisyUI",
+      "TailwindCSS"
+    ],
+    "title": "Buy Source Code - Template Website for Product landing Pages",
+    "year": "2023"
+  },
+  {
+    "_id": "129c2277-8fb0-400d-8ebe-e80bf5287820",
+    "_type": "project",
+    "challenges": null,
+    "description": null,
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/83b5e53d5fc7eec4a8c49e2494c63e743cccbd8d-1366x779.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": null,
+    "slug": null,
+    "subtitle": null,
+    "tags": null,
+    "title": "Gem Marketplace Website",
+    "year": "2025"
+  },
+  {
+    "_id": "155754e2-acc5-4ec5-88c8-b1cb542dc339",
+    "_type": "project",
+    "challenges": null,
+    "description": null,
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/b6d095f8512a0f1ba0c0cb59eac47051a097bc41-328x678.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": [
+      "- **Authentication:** User login and registration using Firebase Auth.\n- **Role-based Access:** User roles (admin, driver) with different dashboards and permissions.\n- **Admin Dashboard:**\n    - View overview, incidents, and manage drivers.\n    - Fetch and display incidents and driver data.\n- **Driver Dashboard:** (code references exist, but details not fully shown)\n- **Incident Reporting:**\n    - Incidents have statuses (pending, in progress, resolved).\n    - Incidents can include messages and images.\n    - Local storage for unsent messages (retry logic).\n- **Alerts System:**\n    - Display nearby alerts on a Google Map with markers.\n    - Alerts have types (hazard, traffic, weather, maintenance), severity, and location.\n    - Users can create alerts.\n- **Ride Tracking:**\n    - Ride model includes route, distance, duration, speed, weather, and alerts.\n- **Augmented Reality Placeholder:**\n    - AR features are not implemented yet; a placeholder screen is shown.\n- **Settings and Support:**\n    - Settings screen, privacy policy, and help/support screens.\n- **Image Handling:**\n    - Pick images from camera/gallery.\n    - Show image picker dialog.\n    - Upload images (server URL is a placeholder: localhost).\n- **Network and Server Diagnostics:**\n    - Utilities to check server health and connectivity.\n    - Console logging for debugging and diagnostics.\n- **UI:**\n    - Material Design, custom icons, and navigation.\n    - Bottom navigation for main sections (Home, Alerts, AR).\n    - Splash screen and welcome screen for unauthenticated users."
+    ],
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/0c4ac5d4c24d4edeb605ec595abfcf2bcb887460-294x400.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/d131ec03db441e383823dd9211a1e6c6377f1ac6-294x587.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/a0dbaad78626550d1c5b609522fd9e1850c29082-322x661.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/d548374e31a6905e5f49487ec17bbd4223770a6d-319x656.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/3d9954f4cdaf9d82530902c5b124283c63b62737-319x657.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/fdaaec0322e58830324bae67cd8c497512fb1365-334x679.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/cb931c7dd1a408554129390bef1b20b82ee6de21-328x680.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/1cef0def2cf8438e9d8c0a76cdf26ed188a91a9e-331x683.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/f96edd0875513ed7f044c7bb7a602490a49c6ac1-331x678.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "virtu-ride"
+    },
+    "subtitle": null,
+    "tags": [
+      "Flutter",
+      "Dart",
+      "Mongodb"
+    ],
+    "title": "Virtu Ride - Vehicle Incident Reporting System",
+    "year": "2025"
+  },
+  {
+    "_id": "23d2989f-65f4-4128-98f1-c3a5abf42bfa",
+    "_type": "project",
+    "challenges": null,
+    "description": "An e-commerce mobile application built with native Android.",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/81139439fdd3bce3eb54f5f8978887c018f8c51a-1640x924.png",
+    "learnings": null,
+    "links": {
+      "github": "https://github.com/krishanthan4/BeFit-sports_ecommerce_platform_-_mobile_app"
+    },
+    "longDescription": [
+      "BeFit is a native Android e-commerce application focused on fitness products. Built entirely in Java with Material Design 3, it demonstrates deep knowledge of the Android platform.",
+      "The app features product catalogs, shopping cart functionality, user authentication, and order management — all backed by a local SQLite database for offline-first capabilities.",
+      "Material 3 design principles ensure the app feels modern and polished, with smooth animations, dynamic color theming, and responsive layouts across different screen sizes."
+    ],
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/0c03ff7b72d6f36c15b273a862c5bbde57c0b431-1863x1024.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/1a548d65dbc1ec4171c3019fbefaed2b4f984cea-1862x1025.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/c48f34adfc4e370e36e2e3fafbc0e19571c51bed-1640x924.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "befit"
+    },
+    "subtitle": "Native Android E-Commerce",
+    "tags": [
+      "Java",
+      "Material3",
+      "SQLite",
+      "Android"
+    ],
+    "title": "BeFit",
+    "year": "2025"
+  },
+  {
+    "_id": "2fbeeeff-34ab-4c1d-9d59-6a0230618a26",
+    "_type": "project",
+    "challenges": null,
+    "description": null,
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/c532d44aed7b7c7b88003fd421986ed8a49303d1-1369x821.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/fb1c10c73db02cd4a8f5499730b15cd86a74c283-1365x821.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "celestia"
+    },
+    "subtitle": null,
+    "tags": null,
+    "title": "Celestia - Learning Management System",
+    "year": "2025"
+  },
+  {
+    "_id": "33b3d6c6-86bc-4dff-9e3c-06ed0045a42c",
+    "_type": "project",
+    "challenges": null,
+    "description": "I get lot's and lot's of project ideas. but I don't have time to build all of them. So I document them which allows anyone to use them for free.",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/729becb5dfb8a54a27fbb75bf190aed1285bb12b-1232x1604.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/c71f9dfda60b5de87d46b4975612252fa8ef0dc0-1232x5108.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "steal-my-idea"
+    },
+    "subtitle": "all of my product ideas in one place",
+    "tags": null,
+    "title": "Steal My Idea",
+    "year": "2025"
+  },
+  {
+    "_id": "3c358e8a-fe96-4f03-8aab-4a3496d08a83",
+    "_type": "project",
+    "challenges": null,
+    "description": "Prototype generated by Lovable AI",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/52eadffad7b43f63c057af996a9369b20855295f-1232x938.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/5c86f773ed8866e87978eb3d80e6b35b1db8f6d5-1232x1396.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/e25494994f91b702d75b1a60c34d537ebdb09e43-1212x722.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/142e704a35a41095464116127b65ae5435671730-1232x780.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "note-to-flashcard"
+    },
+    "subtitle": "generate Flashcards by uploading Note PDFs",
+    "tags": [
+      "react.js",
+      "lovable"
+    ],
+    "title": "Note To Flashcard - generate Flashcards for Notes (demo)",
+    "year": "2025"
+  },
+  {
+    "_id": "40d2e523-ea0a-424f-8502-97f0be91db23",
+    "_type": "project",
+    "challenges": null,
+    "description": "add courses, manage events",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/dbec6edc311b185b4412b956a13b07bf9ac6d50e-308x645.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/38f2821e82c40df517aa17555335c68ca7aa6832-309x649.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/31f83296934ac28b168d9613a52a5aca5c3daecc-307x630.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/da06630e4889b8dc70b44c61ed1c8f8b58404a4c-306x627.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/e3eb5ed9bc006306c1f9092359ec81d327f86b34-308x647.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "coursecompass"
+    },
+    "subtitle": "university courses viewing app",
+    "tags": [
+      "react-native",
+      "expo"
+    ],
+    "title": "CourseCompass",
+    "year": null
+  },
+  {
+    "_id": "54162ee3-3b0a-4b01-b7ce-bda369fade33",
+    "_type": "project",
+    "challenges": null,
+    "description": "A messaging application with chatting and stories features.",
+    "gradient": null,
+    "imageUrl": null,
+    "learnings": null,
+    "links": {
+      "github": "https://github.com/krishanthan4/messaging_app_v2.00.01__Expo-JavaEE"
+    },
+    "longDescription": [
+      "Let's Chat is a full-featured messaging application inspired by modern chat platforms. It supports real-time messaging, media sharing, and a Stories feature similar to Instagram/WhatsApp.",
+      "Built with Expo for cross-platform mobile support and Java EE on the backend, the app handles real-time communication through WebSocket connections with MySQL for persistent storage.",
+      "The Stories feature allows users to share ephemeral content that disappears after 24 hours, with rich media support including images and short videos."
+    ],
+    "order": null,
+    "screenshotUrls": null,
+    "slug": {
+      "_type": "slug",
+      "current": "let-s-chat"
+    },
+    "subtitle": "Real-time Messaging Application",
+    "tags": [
+      "Expo",
+      "Java EE",
+      "MySQL",
+      "WebSocket"
+    ],
+    "title": "Let's Chat",
+    "year": "2024"
+  },
+  {
+    "_id": "56df0e3b-c7b0-40dc-85d5-91361e957ba4",
+    "_type": "project",
+    "challenges": null,
+    "description": "made for a cyber security organization",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/3640d533fee5d9ae878f164e5ac5849d8fad726d-1391x1502.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/dc739cf58d78b305b359332b6ab675c789cc4037-1377x819.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "ctf-submission-portal"
+    },
+    "subtitle": "submit capture the flag challenges for a cyber security platform",
+    "tags": null,
+    "title": "CTF submission portal",
+    "year": "2025"
+  },
+  {
+    "_id": "575dbef1-cc51-4a04-bae4-5edc8edcf78b",
+    "_type": "project",
+    "challenges": null,
+    "description": "An all-in-one investment guiding central hub.",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/e893b9b67b6a7f3beda5eca0c725c78a6ad5a7e6-1211x703.png",
+    "learnings": null,
+    "links": {
+      "live": "https://newbie-investor.vercel.app/"
+    },
+    "longDescription": [
+      "Newbie Investor is designed to demystify investing for beginners. The platform provides curated learning paths, investment calculators, market overviews, and community discussions.",
+      "Built with Next.js and PostgreSQL through Prisma ORM, the platform features personalized dashboards, progress tracking, and interactive educational content.",
+      "The goal was to create a safe space where new investors could learn without the intimidation of traditional financial platforms."
+    ],
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/3e12fed7171352a00595aa485484e51979bd9d26-1232x2902.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/7870de8a71cfe4352a1aa66834fc8f90ae94f1da-1214x722.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/f4166343a2c62946908f188e3f7e476e5699cea8-1232x1940.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/cd6ed208eaef884027c20f20b65002fe61c977be-1232x2061.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "newbie-investor"
+    },
+    "subtitle": "Investment Guidance Hub",
+    "tags": [
+      "Next.js",
+      "PostgreSQL",
+      "Prisma"
+    ],
+    "title": "Newbie Investor - teaching finance for beginners (demo)",
+    "year": "2025"
+  },
+  {
+    "_id": "60b9f5e7-1c14-48cc-8dc5-0c48f39f65df",
+    "_type": "project",
+    "challenges": null,
+    "description": null,
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/23e38a398b2f96dfd42e1fd7de83e0c603e5322b-318x657.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": [
+      "- Developed a cross-platform mobile application using Flutter and Dart, targeting Android devices.\n- Integrated Firebase services including Authentication, Firestore, Realtime Database, and Google Services for backend and cloud functionality.\n- Utilized Android Gradle build system with Kotlin support for native Android integration.\n- Implemented user authentication flows: registration, login, password reset, and email verification.\n- Structured codebase with modular directories for Customer and Service Provider roles, supporting role-based navigation and features.\n- Managed project dependencies and build configuration using Gradle, with support for Google and JetBrains plugins.\n- Leveraged asset management for images and UI resources to enhance user experience.\n- Employed repository pattern for authentication logic to promote code maintainability and testability.\n- Configured Flutter Native Splash for improved app launch experience.\n- Maintained project documentation and configuration files for streamlined development and deployment."
+    ],
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/bcc9f80432ce04814b1a9063ed6f150b9ce6f0bf-317x655.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/27415337a028ab40f2a5d3497a04a9379617bfa5-317x663.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/40300500558d24d3f6a70a52870e367396e6c2e3-317x654.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/0921bffcf138bfbc3cdb3984d5c6f1f8af11d225-316x657.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "connect"
+    },
+    "subtitle": "micro jobs managing platform",
+    "tags": [
+      "Flutter",
+      "Dart",
+      "Firebase"
+    ],
+    "title": "Connect - Micro Jobs Managing Platform",
+    "year": "2025"
+  },
+  {
+    "_id": "7dbe3380-4b13-4f01-9315-f8fef71d154e",
+    "_type": "project",
+    "challenges": null,
+    "description": null,
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/5fa423732fbc72d3aa62a41ca0b35e325206f0eb-1210x721.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/db7bf610f0ed6fb86008bed56d28168593d77eef-1208x722.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/05a13bdb3140e378d8f695ee9001152de388485d-1206x720.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/f420fb0feee94d4713f043a526630000260646c4-1199x719.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/491a92f881effa3bbb685737d94d28fc0586a449-1211x720.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/e91f8e0b80088a4b335d9d659c6a3bf08530b7e9-1207x722.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "azurebay-hotel-website"
+    },
+    "subtitle": "Hotel website",
+    "tags": [
+      "Next.js",
+      "Framer Motion",
+      "TailwindCSS"
+    ],
+    "title": "Azurebay - Hotel Website",
+    "year": "2024"
+  },
+  {
+    "_id": "7e13df91-58c9-4ef6-bc83-27d403cbac52",
+    "_type": "project",
+    "challenges": null,
+    "description": "A personal journal that looks like a social media platform.",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/d600170847b028e7100ebd0bc89c18e03bd67b88-1125x708.png",
+    "learnings": null,
+    "links": {
+      "live": "https://whatyoufeel.vercel.app/"
+    },
+    "longDescription": [
+      "WhatYouFeel reimagines personal journaling through the familiar lens of social media. The interface looks and feels like a social platform, but everything is private — your posts, your feed, your timeline.",
+      "The concept is simple: leverage the addictive design patterns of social media for something positive — self-reflection and personal growth. Users can post entries, add media, tag moods, and look back on their emotional journey."
+    ],
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/7834d5dd942e2f8965c7654ea5b066d346d6f417-1139x653.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "whatyoufeel"
+    },
+    "subtitle": "journal just like you post stuffs in twitter, short blogging but just for you :)",
+    "tags": [
+      "journal",
+      "next.js",
+      "what you feel"
+    ],
+    "title": "WhatYouFeel - Journal As a Social Media",
+    "year": "2025"
+  },
+  {
+    "_id": "8ac392b2-4916-4f64-9282-bbb4ac0a4cc0",
+    "_type": "project",
+    "challenges": null,
+    "description": "this is a fan made website with some sound effects, 3D models, and 3d elements",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/1870ead0ad7f796e6af0bc55f01f94e416d0c0a2-1227x720.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/27d4fec4cd4bace3dfa86859c10ef50d6c900779-1232x726.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/5808fdaa1dc5fe5229e8d388e3651a83fc09db0b-1227x721.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/fc2b045f4bc8a7cfedb893554aff8e3180e9e198-1230x725.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/805e44378c364f23da432fa666c66d3519d4809f-1217x656.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "assassins-creed-3d-website"
+    },
+    "subtitle": "3D Website Created to learn three.js",
+    "tags": [
+      "Next",
+      "three.js",
+      "Framer Motion",
+      "TailwindCSS"
+    ],
+    "title": "Assassins Creed 3D Website ",
+    "year": "2024"
+  },
+  {
+    "_id": "8f60376b-5d86-4535-9d26-d510e2a55c93",
+    "_type": "project",
+    "challenges": null,
+    "description": "Resort Management app build for book rooms , services, and view offers. build with android (java)  + sqlite",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/cae2c74526fb70bde82aab3c750cc08f60792de2-333x682.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/2c8fa130b78101be4e854bd760534d0b40b630ec-334x679.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/efcefdc7cdeb9a728a2c53f7ef052629f5b9019e-331x679.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/7c9861de56ca66fbd46fea55d32da2b18330801b-333x683.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/4c166e62d4829aef391829c519b99203f5764ed5-331x681.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/18a96b0b5621e412c1fa1256cf243c74e01a47ec-330x678.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "luxevista-resort-application"
+    },
+    "subtitle": "Resort Management app build for book rooms , services, and view offers. ",
+    "tags": [
+      "android",
+      "Java",
+      "SQLite"
+    ],
+    "title": "LuxeVista - Resort Application (demo)",
+    "year": "2025"
+  },
+  {
+    "_id": "9865ea4a-92ed-44e2-b80b-6d4c696ba7bc",
+    "_type": "project",
+    "challenges": [
+      "converting the youTube playlist to a course video list"
+    ],
+    "description": "Watch courses just like you paid for it ,but without paying any single $",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/c10e8645579f9c8dbaf110baa7ea67963a188e5f-1232x794.png",
+    "learnings": null,
+    "links": {
+      "github": "https://github.com/krishanthan4/edutube_v2__next-js_firebase"
+    },
+    "longDescription": [
+      "we all use YouTube right?. for educational, entertainment, music etc.\nYouTube has better educational content than in coursera or udemy. but the problem is YouTube is not made for educational purpose. it is for everything. so it is so distractable.",
+      "I used to run a background video while doing shallow works usually. so if I need to use the same platform for a focused work. That's why I build Edutube. It transfer the YouTube playlist to just like teachable like platform premium course.",
+      "It has daily streak, heat map, course completion certifications as well"
+    ],
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/dafb0285f70cbc4e77cbeb80f712b2e33a219731-1232x5260.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/58c87e6df52d162024baec0cf7831ca9e7db11df-1232x767.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/492114246fac4c2418b42164770ecd3cd5041684-1232x980.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "edutube"
+    },
+    "subtitle": "convert Youtube playlist to a premium course building platform",
+    "tags": [
+      "Next.js",
+      "Tailwindcss",
+      "Javascript",
+      "zustand",
+      "firestore firebase"
+    ],
+    "title": "Edutube - Watch YouTube Playlist Like Premium Course For Zero Cost.",
+    "year": "2024"
+  },
+  {
+    "_id": "a98e1565-8ca6-451f-bbea-281e150211c6",
+    "_type": "project",
+    "challenges": [
+      "I have to learn & create springboot backend in 10 days."
+    ],
+    "description": "Employee Management System suitable for a university or a educational institute. created with Next.js and Springboot",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/8300ef12ff48f8f3d2ae3d8bf9ca857000e85225-1302x768.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": [
+      "Employee Management System suitable for a university or a educational institute. created with Next.js and Springboot"
+    ],
+    "order": null,
+    "screenshotUrls": null,
+    "slug": {
+      "_type": "slug",
+      "current": "sahira-employee-management-system"
+    },
+    "subtitle": "employee management system",
+    "tags": [
+      "Next.js",
+      "Springboot",
+      "MySQL",
+      "Hibernate"
+    ],
+    "title": "Sahira - Employee Management System",
+    "year": "2025"
+  },
+  {
+    "_id": "aafca57f-53ed-480e-bd14-60f570ef3b38",
+    "_type": "project",
+    "challenges": null,
+    "description": null,
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/48a6e61fe9945b8128183fe4e70b52c65e736e69-1368x821.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": [
+      "- Developed a full-stack library management system using the MERN stack (MongoDB, Express.js, React, Node.js) with TypeScript for both backend and frontend.\n- Implemented RESTful API endpoints for authentication, book management, user management, notifications, and borrowing operations using Express.js and TypeScript.\n- Built a responsive frontend application with React, TypeScript, and Vite, featuring protected routes, role-based access (Admin, Librarian, User), and reusable UI components.\n- Integrated real-time notifications and updates using Socket.IO for enhanced user experience.\n- Established comprehensive automated testing with Jest for backend (unit and integration tests) and React Testing Library for frontend components and pages.\n- Utilized context API for global authentication state management in the frontend.\n- Configured CI/CD deployment pipelines with Render and included environment-specific YAML configuration files.\n- Applied modular code organization with clear separation of concerns: controllers, models, routes, middleware, and services.\n- Employed ESLint and TypeScript for code quality, static analysis, and maintainability across the codebase.\n- Documented setup, testing, and deployment processes with detailed README and TESTING.md files."
+    ],
+    "order": null,
+    "screenshotUrls": null,
+    "slug": {
+      "_type": "slug",
+      "current": "shelf-savv"
+    },
+    "subtitle": null,
+    "tags": [
+      "react.js",
+      "Tailwindcss",
+      "Mongodb",
+      "node.js",
+      "CI/ CD"
+    ],
+    "title": "Shelf Savv - Library Management System",
+    "year": "2025"
+  },
+  {
+    "_id": "c07d61dc-030b-4d00-9ab8-3e7ffebde720",
+    "_type": "project",
+    "challenges": null,
+    "description": null,
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/9600e21c50af653e6695a766a24afdea5ac39a34-1232x5106.png",
+    "learnings": null,
+    "links": null,
+    "longDescription": null,
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/9600e21c50af653e6695a766a24afdea5ac39a34-1232x5106.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "sprinsec-company-website"
+    },
+    "subtitle": "tech company website",
+    "tags": [
+      "Next.js",
+      "Tailwindcss"
+    ],
+    "title": "SprinSec Company Website",
+    "year": "2022"
+  },
+  {
+    "_id": "ccd4e8a9-1924-47ad-89c5-31e5dd736248",
+    "_type": "project",
+    "challenges": null,
+    "description": "A corporate website for Skyline Access Solutions (PVT) LTD, a Sri Lankan rope access and industrial painting company.",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/94035fad6a757b59ae1f89bf20df0ca0aaf01a0e-1366x827.png",
+    "learnings": [
+      "client communications",
+      "handling contracts and legal documents"
+    ],
+    "links": {
+      "live": "https://www.skyline-access.com/"
+    },
+    "longDescription": [
+      "A friend of mine came with his coworker to setup some professional emails for his company. within that after couple of conversations;\nclient: \"do you build websites?\"\nme: \"ya\"\n(after seeing some samples and design ideas)\nclient: \"OK, lets do that\"\n\nthat's how it built"
+    ],
+    "order": null,
+    "screenshotUrls": [
+      "https://cdn.sanity.io/images/9edgjelf/production/aaebb09dc4b3a48c68cc19d3a971ba6de954d0f4-1204x719.png",
+      "https://cdn.sanity.io/images/9edgjelf/production/c6cdaa675606e7be589e0c7bef0b9837d053254f-1205x720.png"
+    ],
+    "slug": {
+      "_type": "slug",
+      "current": "skyline-access-solutions-website"
+    },
+    "subtitle": "Corporate Website",
+    "tags": [
+      "Next.js",
+      "Tailwindcss",
+      "Framer Motion",
+      "SEO",
+      "Resend"
+    ],
+    "title": "Skyline Access Solutions - Website",
+    "year": "2025"
+  },
+  {
+    "_id": "e6aad2cb-e504-4eaa-8846-e03fd35ba8f0",
+    "_type": "project",
+    "challenges": [
+      "Reliable Bluetooth communication between ESP32 and mobile app",
+      "Designing a gamification system that actually motivates users"
+    ],
+    "description": "An IoT project designed to control mobile addiction, built with ESP32 and a mobile app featuring a gamified approach.",
+    "gradient": null,
+    "imageUrl": "https://cdn.sanity.io/images/9edgjelf/production/e132e65f8389fd9ef7333d654339c8cb9bffe119-800x600.jpg",
+    "learnings": [
+      "IoT development and hardware-software integration",
+      "Gamification design principles",
+      "Cross-platform mobile development with Expo"
+    ],
+    "links": {
+      "github": "https://github.com/krishanthan4/zeroaddiction_v1_EXPO-JavaEE"
+    },
+    "longDescription": [
+      "Zero Addiction tackles a real-world problem: mobile phone addiction. The project combines hardware (ESP32 microcontroller) with a mobile application to create a gamified system that encourages users to reduce screen time.",
+      "The ESP32 device acts as a physical companion that communicates with the mobile app via Bluetooth. When users complete 'offline challenges' , like reading, exercising, or socializing , they earn points and unlock achievements.",
+      "The mobile app, built with Expo (React Native), features progress tracking, social leaderboards, and reward systems. The backend uses Java EE with Hibernate for robust data persistence."
+    ],
+    "order": null,
+    "screenshotUrls": null,
+    "slug": {
+      "_type": "slug",
+      "current": "zero-addiction"
+    },
+    "subtitle": "IoT × Mobile — Gamified Addiction Control",
+    "tags": [
+      "Java EE",
+      "Hibernate",
+      "Expo",
+      "Arduino",
+      "ESP32"
+    ],
+    "title": "Zero Addiction",
+    "year": "2024"
+  }
+]

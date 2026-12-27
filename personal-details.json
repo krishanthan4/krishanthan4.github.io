@@ -35,7 +35,7 @@
   ],
   "clients": [
     {
-      "name": "Hack Kap",
+      "name": "Hack Kap (PVT) LTD",
       "industry": "Cybersecurity",
       "year": "2025",
       "work": "Built a Next.js and TypeScript submission portal integrated with the Google Drive API for security challenges, eliminating manual file handling for 40+ users. Also developed the MVP of a cloud-native cybersecurity training platform with CTF labs.",
@@ -49,11 +49,18 @@
       "url": "https://mhdosahut.com"
     },
     {
-      "name": "Skyline Access",
+      "name": "Skyline Access (PVT) LTD",
       "industry": "Business Services",
       "year": "2025",
       "work": "Launched and maintained an SEO-optimized client website, structuring site metadata and architecture to reach top Google rankings for targeted keywords.",
       "url": "https://skyline-access.com"
+    },
+    {
+      "name": "Eagle Brooms & Brushes (PVT) LTD",
+      "industry": "Business Services",
+      "year": "2025",
+      "work": "Launched and maintained an SEO-optimized client website, structuring site metadata and architecture to reach top Google rankings for targeted keywords.",
+      "url": ""
     }
   ],
   "services": [
@@ -166,186 +173,129 @@
   "projects": [
     {
       "slug": "resume2apply",
-      "title": "Resume2apply",
-      "subtitle": "Full-Stack Resume & Job Application Platform",
-      "year": "2025",
-      "description": "A full-stack job application platform for tracking jobs, managing target companies, and generating ATS-optimized resumes and cover letters.",
+      "title": "Resume2Apply",
+      "subtitle": "Full-Stack Job Application & CV Platform",
+      "year": "2026",
+      "description": "Full-stack job application platform with multi-provider auth, Kanban tracking, ATS-optimized PDFs, and automated outreach.",
       "longDescription": [
-        "Resume2apply is a full-stack job application platform built to streamline the job search process. It combines job tracking, company management, and document generation in one place.",
-        "I architected protected server-side API routes and custom multi-provider authentication across Email/Password, Google OAuth, and Outlook OAuth. The app includes an interactive Kanban board for job tracking, dynamic resume/cover letter generation with ATS-optimized PDF export, and automated email outreach workflows using Resend with OAuth-authenticated Gmail and Outlook sending."
+        "A full-stack job application platform built with Next.js, TypeScript, React 19, Tailwind CSS v4, MongoDB, Mongoose, Zustand, and Resend.",
+        "Architected a full-stack job application platform featuring protected server-side API routes and custom multi-provider authentication across Email/Password, Google OAuth, and Outlook OAuth.",
+        "Built an interactive job-tracking workflow featuring a dynamic Kanban board, target company management, responsive client-side state synchronization, and smooth UI transitions.",
+        "Engineered dynamic resume and cover letter generation engines to compile and export ATS-optimized PDFs directly from structured user profile data.",
+        "Implemented automated email outreach workflows combining transactional email delivery with OAuth-authenticated Gmail and Outlook sending for direct cover letter dispatch and follow-ups."
       ],
       "tags": [
         "Next.js",
         "TypeScript",
         "React 19",
-        "Tailwind CSS",
+        "Tailwind CSS v4",
         "MongoDB",
+        "Mongoose",
         "Zustand",
         "Resend"
       ],
-      "links": {},
+      "image": "assets/project_images/resume2apply/cover.png",
+      "screenshots": [
+        "assets/project_images/resume2apply/shot-1.png",
+        "assets/project_images/resume2apply/shot-2.png",
+        "assets/project_images/resume2apply/shot-3.png",
+        "assets/project_images/resume2apply/shot-4.png",
+        "assets/project_images/resume2apply/shot-5.png"
+      ],
+      "links": {
+        "live": "https://resume2apply.krish4.tech",
+        "github": "https://github.com/krishanthan4/resume2apply"
+      },
       "challenges": [
-        "Supporting multiple authentication providers (Email/Password, Google OAuth, Outlook OAuth) with a consistent secure session flow.",
-        "Generating ATS-optimized PDFs from structured profile data while keeping the editing experience smooth."
+        "Supporting consistent, secure sessions across Email/Password, Google OAuth, and Outlook OAuth.",
+        "Sending outreach from a user's own mailbox reliably without triggering spam filters or account bans."
       ],
       "learnings": [
-        "Designing protected server-side API routes and auth flows for real multi-provider use cases.",
-        "Building workflow-driven product features (Kanban, outreach, document generation) that connect into one cohesive system."
+        "Designing protected server-side API routes and multi-provider auth flows for real accounts.",
+        "Connecting document generation, scheduling, and tracking into one cohesive workflow."
       ],
       "order": 1
     },
     {
-      "slug": "week-tracker",
-      "title": "Week Tracker",
-      "subtitle": "Weekly Schedule & Activity Tracking Application",
-      "year": "2025",
-      "description": "A weekly time-tracking web app with a calendar-style grid, analytics dashboard, and Google-authenticated cloud sync.",
+      "slug": "pulse-api",
+      "title": "Pulse",
+      "subtitle": "Heartbeat Monitoring API",
+      "year": "2026",
+      "description": "Distributed REST API that detects silently stalled scheduled jobs, opens incidents, and fires deduplicated webhook alerts.",
       "longDescription": [
-        "Week Tracker is a weekly time-tracking web application designed around a calendar-style grid for fast activity logging.",
-        "It supports multi-cell drag selection, percentage-based partial slot splits, collapsible sleeping hours, 30/60-minute granularity controls, and customizable activity labels categorized by productivity level. I also built a memoized analytics engine that filters logs across time ranges, calculates hour breakdowns, and infers unlogged sleep gaps within configured sleep windows."
+        "Developed a REST API that detects scheduled jobs that silently stop running: jobs send heartbeat pings, and a missed deadline opens an incident and triggers a webhook alert.",
+        "Implemented deadline tracking with Redis sorted sets and an atomic Lua script, so each overdue monitor is claimed by exactly one replica, preventing duplicate alerts in a horizontally scaled deployment.",
+        "Designed the PostgreSQL schema for monitors and incident history with versioned Flyway migrations, and documented the API with OpenAPI/Swagger and standardized RFC 9457 error responses.",
+        "Containerized with a multi-stage Docker build and deployed two replicas to Kubernetes (k3s) on Oracle Cloud Arm64, with liveness and readiness probes, graceful shutdown and Kubernetes Secrets."
       ],
       "tags": [
-        "Next.js",
-        "Tailwind CSS",
-        "Firebase Firestore",
-        "Zustand",
-        "Headless UI"
+        "Java 21",
+        "Spring Boot",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "Flyway",
+        "OpenAPI"
       ],
-      "links": {},
+      "gradient": "linear-gradient(135deg, #0d3b32, #09131d, #1a2140)",
+      "links": {
+        "github": "https://github.com/krishanthan4/pulse-api"
+      },
       "challenges": [
-        "Making the calendar grid interaction feel natural while supporting drag selection and partial time-slot splits.",
-        "Keeping analytics accurate across time ranges and custom productivity categories."
+        "Preventing duplicate incident alerts when multiple replicas observe the same missed deadline.",
+        "Running reliable containerized workloads on Arm64 k3s with graceful shutdown."
       ],
       "learnings": [
-        "Modeling time-based UI state carefully to avoid edge-case bugs in scheduling interfaces.",
-        "Using memoized analytics and scoped cloud storage for a responsive, per-user experience."
+        "Using Redis sorted sets and atomic Lua scripts for exactly-once claims in a horizontally scaled service.",
+        "Shipping production-ready APIs with Flyway migrations, RFC 9457 errors, and Kubernetes probes."
       ],
       "order": 2
-    },
-    {
-      "slug": "linkedout",
-      "title": "LinkedOut",
-      "subtitle": "LinkedIn Productivity Blocker for Developers",
-      "year": "2025",
-      "description": "A Chrome extension that gates LinkedIn access behind LeetCode challenges to reduce distractions.",
-      "longDescription": [
-        "LinkedOut is a custom Chrome extension built to reduce social media distractions by gating access to LinkedIn behind interactive coding challenges.",
-        "It uses Manifest V3, real-time URL interception, and DOM manipulation to enforce mandatory LeetCode problem solving before granting access. The extension persists streak data, block timers, and user permissions with chrome.storage and includes a lightweight settings UI for customizing blocking behavior."
-      ],
-      "tags": [
-        "JavaScript",
-        "Chrome Extension",
-        "Manifest V3",
-        "CSS",
-        "HTML"
-      ],
-      "links": {},
-      "challenges": [
-        "Intercepting navigation reliably while working within Manifest V3 extension constraints.",
-        "Keeping the blocking experience firm but usable with configurable settings and persisted state."
-      ],
-      "learnings": [
-        "Practical browser extension architecture using service workers and chrome.storage.",
-        "Designing behavior-change tools with simple, transparent UX."
-      ],
-      "order": 3
-    },
-    {
-      "slug": "letschat",
-      "title": "LetsChat",
-      "subtitle": "Real-Time Messaging Mobile Application",
-      "year": "2024",
-      "description": "A real-time mobile messaging app with WebSocket chat, media sharing, stories, and push notifications.",
-      "longDescription": [
-        "LetsChat is a real-time messaging mobile application built with React Native (Expo) and a Jakarta EE backend.",
-        "It uses persistent socket connections for low-latency bi-directional messaging and live presence updates. The app integrates Firebase Storage and FCM for media/story content and push notifications, and uses FlashList plus AsyncStorage caching to keep message rendering smooth and responsive."
-      ],
-      "tags": [
-        "React Native",
-        "Expo",
-        "Jakarta EE",
-        "Hibernate",
-        "MySQL",
-        "Firebase",
-        "WebSockets"
-      ],
-      "links": {},
-      "challenges": [
-        "Maintaining low-latency real-time messaging with reliable presence updates.",
-        "Keeping large chat lists performant on mobile devices."
-      ],
-      "learnings": [
-        "Building real-time mobile experiences with WebSockets and event-driven notifications.",
-        "Performance tuning in React Native using efficient list rendering and local caching."
-      ],
-      "order": 4
-    },
-    {
-      "slug": "befit",
-      "title": "BeFit",
-      "subtitle": "Sports E-Commerce Mobile Platform",
-      "year": "2024",
-      "description": "A sports e-commerce mobile platform with admin analytics, secure APIs, push notifications, and PDF reporting.",
-      "longDescription": [
-        "BeFit is a sports e-commerce mobile platform with both customer-facing and administrative capabilities.",
-        "I built a real-time admin dashboard for tracking KPIs and sales performance, an automated PDF report generation engine with secure document sharing, persistent session management, and push notification flows for engagement. The system also addressed common web/mobile security risks including SQL Injection, XSS, and CORS issues."
-      ],
-      "tags": [
-        "Java",
-        "Android",
-        "PHP",
-        "MySQL",
-        "Google Maps API",
-        "FCM"
-      ],
-      "links": {},
-      "challenges": [
-        "Delivering reliable admin reporting and PDF generation on mobile.",
-        "Securing API communication and mitigating common injection/CORS vulnerabilities."
-      ],
-      "learnings": [
-        "End-to-end mobile product development with backend integration and operational dashboards.",
-        "Applying practical security hardening in a real application stack."
-      ],
-      "order": 5
     },
     {
       "slug": "sahira-state-university",
       "title": "Sahira State University",
       "subtitle": "Employee Management System",
-      "year": "2024",
-      "description": "A full-stack employee management system for university staff operations, attendance, and records.",
+      "year": "2025",
+      "description": "Enterprise full-stack platform digitizing university staff administration, attendance, and departmental records.",
       "longDescription": [
-        "Sahira State University Employee Management System is a full-stack enterprise web application built to digitize administrative operations for university staff and faculty.",
-        "It includes role-based access control, secure authentication, optimized relational schemas for employee/department data, and responsive CRUD workflows with RESTful APIs for administrative tasks and reporting."
+        "Sahira State University Employee Management System is a full-stack enterprise web application built to digitize and streamline administrative operations, attendance tracking, and record management for university staff and faculty.",
+        "Architected role-based access control (RBAC) and secure authentication mechanisms to enforce strict data privacy standards across departmental roles.",
+        "Designed and optimized relational database schemas to efficiently handle employee records, department structures, and complex data queries with minimal latency.",
+        "Engineered responsive frontend components and RESTful APIs to facilitate seamless administrative CRUD operations, record searching, and automated reporting."
       ],
       "tags": [
         "Java",
         "Spring Boot",
         "React",
         "Next.js",
-        "MySQL"
+        "MySQL",
+        "Hibernate",
+        "RBAC",
+        "REST APIs"
       ],
+      "image": "assets/project_images/sahira.png",
       "links": {},
       "challenges": [
-        "Designing RBAC and data access rules for different departmental roles.",
-        "Structuring relational data for efficient employee and department queries."
+        "Designing RBAC and data access rules that enforce strict privacy boundaries across departmental roles.",
+        "Structuring relational schemas for fast employee, attendance, and department queries."
       ],
       "learnings": [
-        "Building enterprise-style CRUD systems with clear role boundaries.",
-        "Designing maintainable full-stack architectures with Spring Boot and React/Next.js."
+        "Building enterprise-style CRUD systems with clear role boundaries and secure authentication.",
+        "Delivering a Spring Boot backend and React/Next.js frontend as one cohesive application."
       ],
-      "order": 6
+      "order": 3
     },
     {
       "slug": "busease",
       "title": "BusEase",
       "subtitle": "Online Bus Ticket Booking Application",
       "year": "2023",
-      "description": "A cross-platform bus ticket booking app for passengers and operators with in-app payments and real-time alerts.",
+      "description": "Cross-platform passenger and operator transit app with native in-app payments and instant booking alerts.",
       "longDescription": [
-        "BusEase is a cross-platform transit application built for passengers and operators using Flutter and Clean Architecture principles.",
-        "It integrates the PayHere mobile SDK for native in-app ticket purchases and uses Firebase Cloud Messaging for instant booking confirmations and schedule alerts. The app was structured for reliability with role-based flows and crash-aware production monitoring."
+        "Built a cross-platform transit application for 2 distinct user categories (Passengers and Operators) using Flutter and Clean Architecture principles, maintaining a 99.9% crash-free session rate tracked via Firebase Crashlytics.",
+        "Integrated the PayHere mobile SDK to handle in-app ticket purchases securely, processing 100% of user transactions natively and eliminating the need for manual payment verification.",
+        "Configured Firebase Cloud Messaging (FCM) to dispatch instant push notifications for booking confirmations and schedule alerts, ensuring zero-delay communication between operators and passengers."
       ],
       "tags": [
         "Flutter",
@@ -353,18 +303,746 @@
         "Express.js",
         "Firebase Firestore",
         "PayHere",
-        "FCM"
+        "FCM",
+        "Crashlytics"
+      ],
+      "image": "assets/project_images/BusEase/Screenshot%20from%202026-03-12%2018-14-46.png",
+      "screenshots": [
+        "assets/project_images/BusEase/Screenshot%20from%202026-03-12%2018-16-46.png"
+      ],
+      "links": {
+        "github": "https://github.com/krishanthan4/BusEase__flutter_ticket_booking_app"
+      },
+      "challenges": [
+        "Supporting two distinct user roles within a clean, maintainable Flutter codebase.",
+        "Integrating native payment processing and real-time notifications into a single booking flow."
+      ],
+      "learnings": [
+        "Applying Clean Architecture to a cross-platform mobile product.",
+        "Building dependable transaction and notification flows with production crash monitoring."
+      ],
+      "order": 4
+    },
+    {
+      "slug": "week-tracker",
+      "title": "Week Tracker",
+      "subtitle": "Weekly Schedule & Activity Tracking App",
+      "year": "2025",
+      "description": "Weekly calendar-grid time tracker with partial slot splits, memoized analytics, and Google-authenticated cloud sync.",
+      "longDescription": [
+        "A weekly time-tracking web application built with Next.js, Headless UI, Tailwind CSS, Framer Motion, Firebase Firestore, and Zustand.",
+        "Built a weekly time-tracking web application with a calendar-style grid supporting multi-cell drag selection, percentage-based partial slot splits, collapsible sleeping hours, 30/60-minute granularity controls, and customizable activity labels categorized by productivity level.",
+        "Engineered a memoized analytics engine and dashboard that filters activity logs across time ranges, calculates hour breakdowns per label and productivity category, and infers unlogged sleep gaps within configured sleep windows.",
+        "Architected client state persistence, custom scheduling hooks, and owner-scoped cloud storage with Google authentication to isolate per-user activity logs and custom labels.",
+        "Designed a responsive dark-mode interface with edge-aware activity pickers, current-time indicators, confirmation modals, and modular UI components across desktop and mobile layouts."
+      ],
+      "tags": [
+        "Next.js",
+        "Headless UI",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Firebase Firestore",
+        "Zustand"
+      ],
+      "image": "assets/project_images/week-tracker/Screenshot%20from%202026-08-31%2019-10-09.png",
+      "links": {
+        "live": "https://week-tracker.krish4.tech",
+        "github": "https://github.com/krishanthan4/week_tracker-MVP"
+      },
+      "challenges": [
+        "Building custom calendar cells that support drag selection and percentage-based partial slot splits.",
+        "Keeping analytics accurate across time ranges, custom labels, and inferred sleep gaps."
+      ],
+      "learnings": [
+        "Modeling time-based UI state and custom scheduling hooks to avoid edge-case bugs.",
+        "Combining memoized analytics with owner-scoped cloud storage for a responsive, per-user experience."
+      ],
+      "order": 5
+    },
+    {
+      "slug": "befit",
+      "title": "BeFit",
+      "subtitle": "Native Android Sports E-Commerce",
+      "year": "2025",
+      "description": "Sports e-commerce platform with a native Android client, real-time admin dashboard, PDF reporting, and push notifications.",
+      "longDescription": [
+        "BeFit is a sports e-commerce platform spanning a native Android application and a PHP/MySQL web administration portal, built with Java, Google Maps API, FCM, PHP, HTML, CSS, JavaScript, and MySQL.",
+        "Architected a real-time administrative dashboard with dynamic data visualizations to track critical business KPIs and sales performance.",
+        "Engineered an automated PDF report generation engine with custom Canvas drawing and secure document sharing via File Provider.",
+        "Implemented persistent session management and secure API communication for seamless user authentication and data integrity across sessions.",
+        "Integrated push notification systems to deliver real-time promotional content and user engagement alerts via event-driven messaging.",
+        "The native Android client uses Material Design 3 with a local SQLite catalog for responsive browsing and offline-first access."
+      ],
+      "tags": [
+        "Java",
+        "Android",
+        "PHP",
+        "MySQL",
+        "Google Maps API",
+        "FCM",
+        "Material Design 3",
+        "SQLite"
+      ],
+      "image": "assets/project_images/BeFit-Mobile/SOFTWARE%20ENGINEER%20%281%29.png",
+      "screenshots": [
+        "assets/project_images/BeFit-Mobile/Screenshot%20from%202025-05-19%2014-38-22.png",
+        "assets/project_images/BeFit-Mobile/Screenshot%20from%202025-05-19%2015-37-44.png",
+        "assets/project_images/BeFit-Web/Screenshot%20from%202025-05-19%2016-23-51.png",
+        "assets/project_images/BeFit-Web/Screenshot%20from%202025-05-19%2016-29-18.png"
+      ],
+      "links": {
+        "github": "https://github.com/krishanthan4/BeFit-sports_ecommerce_platform_-_mobile_app"
+      },
+      "challenges": [
+        "Generating and securely sharing PDF reports from live sales data on mobile.",
+        "Keeping session management and API communication consistent across web and mobile clients."
+      ],
+      "learnings": [
+        "End-to-end e-commerce product development with admin analytics and reporting.",
+        "Applying secure session handling and event-driven push notifications across platforms."
+      ],
+      "order": 6
+    },
+    {
+      "slug": "shelf-savv",
+      "title": "Shelf Savv",
+      "subtitle": "Library Management System",
+      "year": "2025",
+      "description": "A TypeScript MERN library platform with role-based access, real-time notifications, and automated tests.",
+      "longDescription": [
+        "Shelf Savv is a full-stack library management system built with the MERN stack and TypeScript on both frontend and backend.",
+        "It provides RESTful APIs for authentication, book and user management, notifications, and borrowing operations, paired with protected routes and role-based access for Admin, Librarian, and User accounts.",
+        "Real-time updates are delivered with Socket.IO, quality is maintained with Jest and React Testing Library suites, and the project includes CI/CD deployment configuration and documented setup and testing guides."
+      ],
+      "tags": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Socket.IO",
+        "Jest",
+        "CI/CD"
+      ],
+      "image": "assets/project_images/library_system.png",
+      "links": {},
+      "challenges": [
+        "Coordinating role-based permissions and real-time borrowing updates across clients.",
+        "Maintaining test coverage across backend APIs and frontend pages."
+      ],
+      "learnings": [
+        "Modular backend layering (controllers, models, routes, middleware, services) with TypeScript.",
+        "Automated testing and CI/CD deployment for a full-stack web application."
+      ],
+      "order": 7
+    },
+    {
+      "slug": "ctf-submission-portal",
+      "title": "CTF Submission Portal",
+      "subtitle": "Cybersecurity Challenge Submission Platform",
+      "year": "2025",
+      "description": "A challenge submission portal for a cybersecurity organization, automating file intake with the Google Drive API.",
+      "longDescription": [
+        "Built for Hack Kap, a cybersecurity training organization, to let participants submit Capture-the-Flag challenge work through a structured web portal.",
+        "The portal integrates the Google Drive API to collect and organize submissions automatically, eliminating manual file handling for 40+ users and keeping challenge artifacts easier to review."
+      ],
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Google Drive API",
+        "OAuth 2.0"
+      ],
+      "image": "assets/project_images/ctf.png",
+      "screenshots": [
+        "assets/project_images/CTF_submission_portal/screencapture-localhost-3000-2026-03-14-16_51_55.png",
+        "assets/project_images/CTF_submission_portal/Screenshot%20from%202026-03-14%2016-53-34.png"
       ],
       "links": {},
       "challenges": [
-        "Supporting two distinct user roles (passengers and operators) with clean, maintainable architecture.",
-        "Integrating native payments and real-time notifications into a smooth booking flow."
+        "Automating secure file uploads and organization through the Google Drive API."
       ],
       "learnings": [
-        "Applying Clean Architecture in a cross-platform mobile product.",
-        "Building dependable transaction and notification flows for real-world users."
+        "Integrating third-party OAuth APIs into a client-facing workflow.",
+        "Reducing repetitive manual operations for a real user base."
       ],
-      "order": 7
+      "order": 8
+    },
+    {
+      "slug": "skyline-access-solutions-website",
+      "title": "Skyline Access Solutions",
+      "subtitle": "Corporate Website & SEO",
+      "year": "2025",
+      "description": "A fast, SEO-focused corporate website for a Sri Lankan rope access and industrial painting company.",
+      "longDescription": [
+        "A corporate website for Skyline Access Solutions (PVT) LTD, a Sri Lankan rope access and industrial painting company, built after setting up the company's professional email infrastructure.",
+        "I structured the pages, metadata, and content architecture around targeted search terms to improve organic visibility, and added a contact flow backed by Resend for reliable enquiry delivery."
+      ],
+      "tags": [
+        "Next.js",
+        "Tailwind CSS",
+        "Framer Motion",
+        "SEO",
+        "Resend"
+      ],
+      "image": "assets/project_images/website_images/skyline/Screenshot%20from%202025-12-13%2020-26-57.png",
+      "screenshots": [
+        "assets/project_images/website_images/skyline/Screenshot%20from%202026-03-13%2014-54-38.png",
+        "assets/project_images/website_images/skyline/Screenshot%20from%202026-03-13%2014-55-04.png"
+      ],
+      "links": {
+        "live": "https://www.skyline-access.com/"
+      },
+      "challenges": [
+        "Translating technical industrial services into clear, convincing web copy."
+      ],
+      "learnings": [
+        "Client communication, contracts, and SEO-focused metadata structure.",
+        "Shipping and maintaining a live business website."
+      ],
+      "order": 9
+    },
+    {
+      "slug": "edutube",
+      "title": "Edutube",
+      "subtitle": "Playlist-to-Course Learning Platform",
+      "year": "2024",
+      "description": "Turns YouTube playlists into distraction-free course paths with streaks, heatmaps, and completion certificates.",
+      "longDescription": [
+        "YouTube has vast educational content, but its recommendation-driven interface makes focused learning difficult. Edutube converts a YouTube playlist into a structured, Teachable-style course view.",
+        "The app adds daily streaks, an activity heat map, course progress tracking, and completion certifications so learners can work through playlists with a sense of momentum."
+      ],
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Firebase Firestore",
+        "Zustand",
+        "Tailwind CSS"
+      ],
+      "image": "assets/project_images/Edutube/screencapture-localhost-3000-2026-03-16-00_45_04.png",
+      "screenshots": [
+        "assets/project_images/Edutube/screencapture-localhost-3000-courses-2026-03-16-00_47_06.png",
+        "assets/project_images/Edutube/screencapture-localhost-3000-courses-create-2026-03-16-00_46_00.png",
+        "assets/project_images/Edutube/screencapture-localhost-3000-courses-1xKQrBclerhFSF7L9uBQ-viewer-2026-03-16-00_43_59.png"
+      ],
+      "links": {
+        "github": "https://github.com/krishanthan4/edutube_v2__next-js_firebase"
+      },
+      "challenges": [
+        "Transforming an arbitrary YouTube playlist into an ordered course video list."
+      ],
+      "learnings": [
+        "Shaping third-party content into a focused learning product experience.",
+        "Persisting user progress and streaks with Firebase Firestore."
+      ],
+      "order": 10
+    },
+    {
+      "slug": "virtu-ride",
+      "title": "Virtu Ride",
+      "subtitle": "Vehicle Incident Reporting System",
+      "year": "2025",
+      "description": "Flutter app for driver/admin incident reporting, severity-tagged road alerts, and ride tracking.",
+      "longDescription": [
+        "A cross-platform Flutter application for reporting and monitoring vehicle incidents, with distinct dashboards for admins and drivers.",
+        "Incidents carry statuses (pending, in progress, resolved), messages, and images, with local storage and retry logic so unsent reports survive poor connectivity.",
+        "An alerts module displays nearby hazards, traffic, weather, and maintenance warnings with severity markers on a Google Map, while ride records capture route, distance, duration, speed, and weather context."
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "MongoDB",
+        "Firebase Auth",
+        "Google Maps API"
+      ],
+      "image": "assets/project_images/vitu_ride/Screenshot%20from%202026-03-14%2020-27-24.png",
+      "screenshots": [
+        "assets/project_images/vitu_ride/Screenshot%20from%202026-03-14%2020-29-12.png",
+        "assets/project_images/vitu_ride/Screenshot%20from%202026-03-14%2022-00-18.png",
+        "assets/project_images/vitu_ride/Screenshot%20from%202026-03-14%2022-18-15.png"
+      ],
+      "links": {},
+      "challenges": [
+        "Handling image uploads and offline message retries on unreliable mobile networks."
+      ],
+      "learnings": [
+        "Role-based Flutter navigation with Firebase Auth and MongoDB-backed data.",
+        "Combining geolocation, map markers, and incident status workflows."
+      ],
+      "order": 11
+    },
+    {
+      "slug": "connect",
+      "title": "Connect",
+      "subtitle": "Micro-Jobs Managing Platform",
+      "year": "2025",
+      "description": "A Flutter marketplace app connecting customers and service providers with Firebase authentication and roles.",
+      "longDescription": [
+        "Connect is a cross-platform mobile platform for posting and managing micro-jobs, structured around separate Customer and Service Provider roles.",
+        "Authentication covers registration, login, password reset, and email verification through Firebase, with a repository pattern keeping auth logic modular and testable.",
+        "Role-based navigation, native splash screens, and Firebase Realtime Database/Firestore integration support the end-to-end job workflow."
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Firebase Auth",
+        "Firestore",
+        "Repository Pattern"
+      ],
+      "image": "assets/project_images/connect/Screenshot%20from%202026-03-15%2013-05-53.png",
+      "screenshots": [
+        "assets/project_images/connect/Screenshot%20from%202026-03-15%2013-18-43.png",
+        "assets/project_images/connect/Screenshot%20from%202026-03-15%2013-27-40.png"
+      ],
+      "links": {},
+      "challenges": [
+        "Maintaining clean role separation across customer and provider app flows."
+      ],
+      "learnings": [
+        "Structuring Flutter projects with modular role directories and repository-pattern authentication."
+      ],
+      "order": 12
+    },
+    {
+      "slug": "letschat",
+      "title": "Let's Chat",
+      "subtitle": "Real-Time Messaging Mobile App",
+      "year": "2024",
+      "description": "Real-time mobile messaging with WebSocket chat, live presence, stories, and cached 60fps message lists.",
+      "longDescription": [
+        "Developed a bi-directional communication system with persistent socket connections for low-latency text delivery and instant connectivity.",
+        "Integrated Firebase Storage and push notifications to support story-based content & instant user engagement.",
+        "Integrated low-latency bi-directional messaging using WebSockets, enabling instant text connectivity and live user presence updates.",
+        "Achieved 60fps rendering for large message lists using Shopify FlashList and reduced load times with AsyncStorage local caching."
+      ],
+      "tags": [
+        "React Native",
+        "Expo",
+        "Jakarta EE",
+        "Hibernate",
+        "MySQL",
+        "Firebase Storage",
+        "FCM",
+        "WebSockets"
+      ],
+      "gradient": "linear-gradient(135deg, #16294a, #0b1220, #2a1b45)",
+      "links": {
+        "github": "https://github.com/krishanthan4/messaging_app_v2.00.01__Expo-JavaEE"
+      },
+      "challenges": [
+        "Maintaining low-latency messaging and reliable presence updates over persistent sockets."
+      ],
+      "learnings": [
+        "Building real-time mobile communication with WebSockets and FCM.",
+        "Mobile performance tuning with FlashList rendering and AsyncStorage caching."
+      ],
+      "order": 13
+    },
+    {
+      "slug": "zero-addiction",
+      "title": "Zero Addiction",
+      "subtitle": "IoT × Mobile — Gamified Screen-Time Control",
+      "year": "2024",
+      "description": "An ESP32 hardware companion and Expo app that rewards offline challenges to reduce phone addiction.",
+      "longDescription": [
+        "Zero Addiction tackles mobile phone addiction by pairing an ESP32 microcontroller with a mobile app to create a gamified system that encourages time away from the screen.",
+        "The ESP32 communicates with the app over Bluetooth as a physical companion: completing offline challenges such as reading, exercising, or socializing earns points and unlocks achievements.",
+        "The Expo (React Native) app provides progress tracking, leaderboards, and rewards, with Java EE and Hibernate handling persistent data on the backend."
+      ],
+      "tags": [
+        "ESP32",
+        "Bluetooth",
+        "Expo",
+        "React Native",
+        "Java EE",
+        "Hibernate"
+      ],
+      "image": "assets/project_images/zero-addiction/cover.jpg",
+      "links": {
+        "github": "https://github.com/krishanthan4/zeroaddiction_v1_EXPO-JavaEE"
+      },
+      "challenges": [
+        "Reliable Bluetooth communication between the ESP32 device and the mobile app.",
+        "Designing a gamification loop that genuinely motivates offline behavior."
+      ],
+      "learnings": [
+        "IoT hardware-software integration and gamification design principles.",
+        "Cross-platform mobile development with Expo and Java EE persistence."
+      ],
+      "order": 14
+    },
+    {
+      "slug": "linkedout",
+      "title": "LinkedOut",
+      "subtitle": "LinkedIn Productivity Blocker for Developers",
+      "year": "2025",
+      "description": "A Manifest V3 Chrome extension that gates LinkedIn behind LeetCode challenges to protect focus time.",
+      "longDescription": [
+        "Engineered a custom Chrome extension using Manifest V3 to reduce social media distractions by gating access to LinkedIn behind interactive coding challenges.",
+        "Implemented real-time URL interception and DOM manipulation to enforce mandatory LeetCode problem solving before granting web access.",
+        "Designed a seamless local storage state management pipeline using the chrome.storage API to persist daily streak data, block timers, and user access permissions.",
+        "Built a responsive, distraction-free popup UI with custom settings, allowing users to customize blocking parameters and view productivity metrics."
+      ],
+      "tags": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Chrome Extension",
+        "Manifest V3"
+      ],
+      "gradient": "linear-gradient(135deg, #16294a, #0b1220, #2a1b45)",
+      "links": {
+        "github": "https://github.com/krishanthan4/LinkedOut__LinkedIn_Blocker_For_Developers"
+      },
+      "challenges": [
+        "Intercepting navigation reliably within Manifest V3 extension constraints."
+      ],
+      "learnings": [
+        "Browser extension architecture with service workers and chrome.storage.",
+        "Designing behavior-change tools with simple, transparent UX."
+      ],
+      "order": 15
+    },
+    {
+      "slug": "azurebay-hotel-website",
+      "title": "Azurebay",
+      "subtitle": "Hotel Booking Website Demo",
+      "year": "2024",
+      "description": "A polished hotel website concept with animated room showcases and a booking-focused landing flow.",
+      "longDescription": [
+        "Azurebay is a hotel website concept built as a visual and interaction showcase, featuring animated section transitions, room presentations, and a booking-oriented landing flow.",
+        "Built with Next.js, Tailwind CSS, and Framer Motion, it explores how motion and clean typography can make a hospitality site feel premium without sacrificing readability."
+      ],
+      "tags": [
+        "Next.js",
+        "Tailwind CSS",
+        "Framer Motion"
+      ],
+      "image": "assets/project_images/website_images/Azurebay__hotel_website/Screenshot%20from%202026-03-15%2013-56-26.png",
+      "screenshots": [
+        "assets/project_images/website_images/Azurebay__hotel_website/Screenshot%20from%202026-03-15%2013-57-26.png",
+        "assets/project_images/website_images/Azurebay__hotel_website/Screenshot%20from%202026-03-15%2013-58-35.png"
+      ],
+      "links": {
+        "live": "https://azurebay.vercel.app"
+      },
+      "challenges": [
+        "Balancing expressive motion with fast, readable page layouts."
+      ],
+      "learnings": [
+        "Using Framer Motion for tasteful, performance-conscious UI animation."
+      ],
+      "order": 16
+    },
+    {
+      "slug": "sprinsec-company-website",
+      "title": "SprinSec",
+      "subtitle": "Tech Company Website",
+      "year": "2022",
+      "description": "A clean company website built for a security-focused technology brand.",
+      "longDescription": [
+        "An early website project for SprinSec, designed to present a security-focused technology company with a clear, credible online presence.",
+        "Built with Next.js and Tailwind CSS, it established the responsive layout and content structure used as a foundation for later client work."
+      ],
+      "tags": [
+        "Next.js",
+        "Tailwind CSS"
+      ],
+      "image": "assets/project_images/website_images/sprinsec_website.png",
+      "links": {},
+      "challenges": [
+        "Presenting technical security services in an approachable way."
+      ],
+      "learnings": [
+        "Responsive page structure and component styling with Next.js and Tailwind CSS."
+      ],
+      "order": 17
+    },
+    {
+      "slug": "whatyoufeel",
+      "title": "WhatYouFeel",
+      "subtitle": "Private Journal Designed Like Social Media",
+      "year": "2025",
+      "description": "A private journaling web app that borrows social-media patterns to encourage regular self-reflection.",
+      "longDescription": [
+        "WhatYouFeel reimagines personal journaling through the familiar lens of a social feed — except everything stays private to the user.",
+        "Users can post entries, attach media, and tag moods to look back on their emotional journey, using engaging interface patterns for a positive habit rather than public performance."
+      ],
+      "tags": [
+        "Next.js",
+        "Tailwind CSS",
+        "Firebase"
+      ],
+      "image": "assets/project_images/whatyoufeel/cover.png",
+      "screenshots": [
+        "assets/project_images/whatyoufeel/shot-1.png"
+      ],
+      "links": {
+        "live": "https://whatyoufeel.vercel.app/"
+      },
+      "challenges": [
+        "Adapting social-feed interactions for a private, single-user context."
+      ],
+      "learnings": [
+        "Designing habit-forming UX patterns for reflection instead of distraction."
+      ],
+      "order": 18
+    },
+    {
+      "slug": "steal-my-idea",
+      "title": "Steal My Idea",
+      "subtitle": "Open Product Idea Vault",
+      "year": "2025",
+      "description": "A public catalog where I document product ideas I don't have time to build, free for anyone to use.",
+      "longDescription": [
+        "I collect far more product ideas than I have time to build. Steal My Idea turns that backlog into a public, searchable catalog so anyone can pick up an idea and run with it.",
+        "The site organizes concepts with clear problem statements and feature outlines, serving as both a lightweight content project and a way to share useful starting points with the community."
+      ],
+      "tags": [
+        "Next.js",
+        "Tailwind CSS",
+        "Content Publishing"
+      ],
+      "image": "assets/project_images/steal-my-idea/screencapture-steal-my-idea-krish4-tech-2026-03-16-01_15_49.png",
+      "screenshots": [
+        "assets/project_images/steal-my-idea/screencapture-steal-my-idea-krish4-tech-ideas-51881a34-9df1-4b7a-8327-6ee1dee70c6e-2026-03-16-01_17_21.png"
+      ],
+      "links": {},
+      "challenges": [
+        "Presenting rough ideas clearly enough for other people to act on."
+      ],
+      "learnings": [
+        "Shipping a small content-driven site with structured, reusable idea entries."
+      ],
+      "order": 19
+    },
+    {
+      "slug": "coursecompass",
+      "title": "CourseCompass",
+      "subtitle": "University Courses Mobile Concept",
+      "year": "2025",
+      "description": "A React Native app concept for browsing university courses and managing academic events.",
+      "longDescription": [
+        "CourseCompass is a mobile UI concept for exploring university course offerings and keeping track of academic events.",
+        "Built with React Native and Expo, it focuses on simple navigation between course details and event schedules as a practical student-facing design exercise."
+      ],
+      "tags": [
+        "React Native",
+        "Expo"
+      ],
+      "image": "assets/project_images/CourseCompass/Screenshot%20from%202026-03-15%2019-51-43.png",
+      "screenshots": [
+        "assets/project_images/CourseCompass/Screenshot%20from%202026-03-15%2020-03-31.png",
+        "assets/project_images/CourseCompass/Screenshot%20from%202026-03-15%2020-04-28.png"
+      ],
+      "links": {},
+      "challenges": [
+        "Organizing course and event information for quick mobile browsing."
+      ],
+      "learnings": [
+        "Building nested navigation and list layouts in React Native with Expo."
+      ],
+      "order": 20
+    },
+    {
+      "slug": "celestia",
+      "title": "Celestia",
+      "subtitle": "Learning Management System Concept",
+      "year": "2025",
+      "description": "An LMS interface showcase for course content, enrollments, and learner progress.",
+      "longDescription": [
+        "Celestia is a learning management system concept exploring how course materials, enrollment, and learner progress can be organized in a clean dashboard.",
+        "The project served as a design and frontend exercise in structuring educational workflows for both instructors and students."
+      ],
+      "tags": [
+        "Learning Management System",
+        "Web UI",
+        "Dashboard"
+      ],
+      "image": "assets/project_images/celestia.png",
+      "screenshots": [
+        "assets/project_images/celestia-2.png"
+      ],
+      "links": {},
+      "challenges": [
+        "Structuring course, instructor, and student views without overwhelming the UI."
+      ],
+      "learnings": [
+        "Designing information-dense dashboards with a clear visual hierarchy."
+      ],
+      "order": 21
+    },
+    {
+      "slug": "note-to-flashcard",
+      "title": "Note to Flashcard",
+      "subtitle": "AI Prototype — PDF Notes to Flashcards",
+      "year": "2025",
+      "description": "A Lovable-generated UI prototype exploring turning uploaded PDF notes into study flashcards.",
+      "longDescription": [
+        "A design prototype exploring a simple study workflow: upload lecture notes as a PDF and review them as flashcards.",
+        "Generated with Lovable as an AI-assisted UI/UX experiment, this project is included as a website showcase of rapid prototyping rather than a production application."
+      ],
+      "tags": [
+        "React",
+        "Lovable",
+        "AI Prototype",
+        "UI/UX"
+      ],
+      "image": "assets/project_images/website_images/note_to_flashcard/screencapture-localhost-8080-2026-03-15-23_45_32.png",
+      "screenshots": [
+        "assets/project_images/website_images/note_to_flashcard/screencapture-localhost-8080-create-2026-03-15-23_44_35.png",
+        "assets/project_images/website_images/note_to_flashcard/screencapture-localhost-3000-2026-03-15-23_55_04.png"
+      ],
+      "links": {},
+      "challenges": [
+        "Framing an AI-generated prototype honestly while still showing the interaction idea."
+      ],
+      "learnings": [
+        "Rapid UI prototyping and evaluating generated output critically."
+      ],
+      "order": 22
+    },
+    {
+      "slug": "newbie-investor",
+      "title": "Newbie Investor",
+      "subtitle": "Investment Learning Hub Demo",
+      "year": "2025",
+      "description": "A beginner-friendly finance demo with curated learning paths, calculators, and market overviews.",
+      "longDescription": [
+        "Newbie Investor is a demo platform designed to make investing less intimidating for beginners, bringing together curated learning paths, investment calculators, market overviews, and community discussion concepts.",
+        "Built with Next.js, PostgreSQL, and Prisma ORM, it explores personalized dashboards, progress tracking, and interactive educational content in a calm, approachable interface."
+      ],
+      "tags": [
+        "Next.js",
+        "PostgreSQL",
+        "Prisma",
+        "Tailwind CSS"
+      ],
+      "image": "assets/project_images/website_images/newbie_investor/Screenshot%20from%202026-03-15%2023-24-10.png",
+      "screenshots": [
+        "assets/project_images/website_images/newbie_investor/screencapture-newbie-investor-vercel-app-calculator-2026-03-15-23_27_06.png",
+        "assets/project_images/website_images/newbie_investor/screencapture-newbie-investor-vercel-app-book-recommandations-2026-03-15-23_36_04.png"
+      ],
+      "links": {
+        "live": "https://newbie-investor.vercel.app/"
+      },
+      "challenges": [
+        "Presenting financial concepts simply without crossing into financial advice."
+      ],
+      "learnings": [
+        "Modeling relational learning data with Prisma and PostgreSQL."
+      ],
+      "order": 23
+    },
+    {
+      "slug": "luxevista-resort-application",
+      "title": "LuxeVista",
+      "subtitle": "Android Resort App Demo",
+      "year": "2025",
+      "description": "A native Android demo for browsing resort rooms, services, and offers with local SQLite storage.",
+      "longDescription": [
+        "LuxeVista is an Android demo application for browsing resort rooms, booking services, and viewing offers, built with Java and SQLite.",
+        "It demonstrates local data persistence, booking flows, and Material-style mobile layouts in an offline-friendly package."
+      ],
+      "tags": [
+        "Java",
+        "Android",
+        "SQLite"
+      ],
+      "image": "assets/project_images/LuxeVista_android_sqlite/Screenshot%20from%202026-03-15%2017-05-23.png",
+      "screenshots": [
+        "assets/project_images/LuxeVista_android_sqlite/Screenshot%20from%202026-03-15%2017-06-23.png",
+        "assets/project_images/LuxeVista_android_sqlite/Screenshot%20from%202026-03-15%2017-07-40.png"
+      ],
+      "links": {},
+      "challenges": [
+        "Managing room, service, and booking data locally with SQLite."
+      ],
+      "learnings": [
+        "Native Android UI flows and local database-backed CRUD operations."
+      ],
+      "order": 24
+    },
+    {
+      "slug": "assassins-creed-3d-website",
+      "title": "Assassin's Creed 3D Experience",
+      "subtitle": "Fan-Made Three.js Learning Experiment",
+      "year": "2024",
+      "description": "A fan-made 3D web experience with models and sound effects, built to learn Three.js.",
+      "longDescription": [
+        "A fan-made tribute website created to learn Three.js, 3D scene composition, sound effects, and scroll-driven motion on the web.",
+        "Built with Next.js, Three.js, Framer Motion, and Tailwind CSS, it is a creative coding experiment included here as a showcase of interactive frontend work."
+      ],
+      "tags": [
+        "Next.js",
+        "Three.js",
+        "Framer Motion",
+        "Tailwind CSS"
+      ],
+      "image": "assets/project_images/website_images/assassins_creed_website_with_3d_models/Screenshot%20from%202026-03-15%2021-23-01.png",
+      "screenshots": [
+        "assets/project_images/website_images/assassins_creed_website_with_3d_models/Screenshot%20from%202026-03-15%2021-32-09.png",
+        "assets/project_images/website_images/assassins_creed_website_with_3d_models/Screenshot%20from%202026-03-15%2021-34-49.png"
+      ],
+      "links": {
+        "github": "https://github.com/krishanthan4/assassins-creed-website-made-with-3d-models"
+      },
+      "challenges": [
+        "Coordinating 3D models, audio, and scroll animations smoothly in the browser."
+      ],
+      "learnings": [
+        "Three.js scene basics and performance-aware interactive web design."
+      ],
+      "order": 25
+    },
+    {
+      "slug": "buy-source-code",
+      "title": "Buy Source Code",
+      "subtitle": "Product Landing Page Template",
+      "year": "2023",
+      "description": "A reusable landing page template for selling and presenting digital products.",
+      "longDescription": [
+        "A template website for product landing pages, designed for presenting and selling source-code products with clear pricing and feature sections.",
+        "Built with Next.js, DaisyUI, and Tailwind CSS as a reusable starting point for fast product launches."
+      ],
+      "tags": [
+        "Next.js",
+        "DaisyUI",
+        "Tailwind CSS"
+      ],
+      "image": "assets/project_images/website_images/buysourcecode.png",
+      "links": {},
+      "challenges": [
+        "Creating a flexible layout that adapts to different product offerings."
+      ],
+      "learnings": [
+        "Component-driven landing page design with Tailwind CSS and DaisyUI."
+      ],
+      "order": 26
+    },
+    {
+      "slug": "gem-marketplace",
+      "title": "Gem Marketplace",
+      "subtitle": "Marketplace Website Concept",
+      "year": "2025",
+      "description": "A visual storefront concept for a gem and jewelry marketplace.",
+      "longDescription": [
+        "A website concept exploring product presentation for a gem marketplace, with emphasis on imagery, category browsing, and a refined shopping layout.",
+        "Included as a design and frontend showcase rather than a live commerce deployment."
+      ],
+      "tags": [
+        "Web Design",
+        "Marketplace",
+        "UI Showcase"
+      ],
+      "image": "assets/project_images/gem_marketplace.png",
+      "links": {},
+      "challenges": [
+        "Showcasing product detail and trust in a visually driven storefront."
+      ],
+      "learnings": [
+        "Designing clean catalog layouts and product-focused visual hierarchy."
+      ],
+      "order": 27
     }
   ]
 }
